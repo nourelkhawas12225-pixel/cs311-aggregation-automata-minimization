@@ -1,0 +1,175 @@
+{
+  "examples": [
+    {
+      "automaton": "Figure 1a (paper example)",
+      "states_before": 3,
+      "states_after": 1,
+      "pairs": 9,
+      "equiv_calls": 6,
+      "formula_nodes": 44,
+      "milliseconds": 0.33
+    },
+    {
+      "automaton": "even number of zeros",
+      "states_before": 6,
+      "states_after": 2,
+      "pairs": 36,
+      "equiv_calls": 12,
+      "formula_nodes": 74,
+      "milliseconds": 0.398
+    },
+    {
+      "automaton": "words ending in ab",
+      "states_before": 4,
+      "states_after": 3,
+      "pairs": 16,
+      "equiv_calls": 6,
+      "formula_nodes": 19,
+      "milliseconds": 0.154
+    }
+  ],
+  "scaling": [
+    {
+      "states": 4,
+      "pairs": 16,
+      "states_after": 3,
+      "equiv_calls": 4,
+      "formula_nodes": 19,
+      "milliseconds": 0.134
+    },
+    {
+      "states": 6,
+      "pairs": 36,
+      "states_after": 6,
+      "equiv_calls": 12,
+      "formula_nodes": 70,
+      "milliseconds": 0.32
+    },
+    {
+      "states": 8,
+      "pairs": 64,
+      "states_after": 8,
+      "equiv_calls": 32,
+      "formula_nodes": 137,
+      "milliseconds": 0.757
+    },
+    {
+      "states": 10,
+      "pairs": 100,
+      "states_after": 10,
+      "equiv_calls": 42,
+      "formula_nodes": 220,
+      "milliseconds": 0.991
+    },
+    {
+      "states": 12,
+      "pairs": 144,
+      "states_after": 12,
+      "equiv_calls": 62,
+      "formula_nodes": 311,
+      "milliseconds": 1.47
+    },
+    {
+      "states": 16,
+      "pairs": 256,
+      "states_after": 16,
+      "equiv_calls": 144,
+      "formula_nodes": 693,
+      "milliseconds": 3.672
+    },
+    {
+      "states": 20,
+      "pairs": 400,
+      "states_after": 20,
+      "equiv_calls": 182,
+      "formula_nodes": 880,
+      "milliseconds": 4.289
+    },
+    {
+      "states": 24,
+      "pairs": 576,
+      "states_after": 24,
+      "equiv_calls": 264,
+      "formula_nodes": 1313,
+      "milliseconds": 6.245
+    }
+  ],
+  "naive": [
+    {
+      "states": 4,
+      "paper_ms": 0.132,
+      "naive_ms": 0.031,
+      "same_relation": true
+    },
+    {
+      "states": 5,
+      "paper_ms": 0.234,
+      "naive_ms": 0.04,
+      "same_relation": true
+    },
+    {
+      "states": 6,
+      "paper_ms": 0.293,
+      "naive_ms": 0.045,
+      "same_relation": true
+    },
+    {
+      "states": 7,
+      "paper_ms": 0.416,
+      "naive_ms": 0.082,
+      "same_relation": true
+    },
+    {
+      "states": 8,
+      "paper_ms": 0.718,
+      "naive_ms": 0.146,
+      "same_relation": true
+    },
+    {
+      "states": 9,
+      "paper_ms": 0.832,
+      "naive_ms": 0.114,
+      "same_relation": true
+    },
+    {
+      "states": 10,
+      "paper_ms": 0.963,
+      "naive_ms": 0.109,
+      "same_relation": true
+    }
+  ],
+  "redundancy": [
+    {
+      "base_states": 4,
+      "copies": 3,
+      "states_before": 12,
+      "states_after": 4,
+      "expected": 4,
+      "milliseconds": 1.507
+    },
+    {
+      "base_states": 5,
+      "copies": 4,
+      "states_before": 20,
+      "states_after": 5,
+      "expected": 5,
+      "milliseconds": 3.659
+    },
+    {
+      "base_states": 6,
+      "copies": 4,
+      "states_before": 24,
+      "states_after": 5,
+      "expected": 5,
+      "milliseconds": 4.998
+    },
+    {
+      "base_states": 8,
+      "copies": 3,
+      "states_before": 24,
+      "states_after": 8,
+      "expected": 8,
+      "milliseconds": 6.257
+    }
+  ]
+}

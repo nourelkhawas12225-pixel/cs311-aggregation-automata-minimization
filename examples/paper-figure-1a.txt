@@ -1,0 +1,12 @@
+# Figure 1a of the paper: a non-minimal NFA for the language {a}*.
+# All three states can be merged, so the answer is a single state.
+states: 0 1 2
+alphabet: a
+initial: 0
+final: 0 1 2
+transitions:
+0 a 0
+0 a 1
+1 a 0
+1 a 2
+2 a 1

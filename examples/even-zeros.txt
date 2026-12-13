@@ -1,0 +1,20 @@
+# A non-minimal DFA for "the number of 0s is even".
+# The minimal automaton needs 2 states; this one has 6, because every
+# state is there three times.
+states: 0 1 2 3 4 5
+alphabet: 0 1
+initial: 0 2 4
+final: 0 2 4
+transitions:
+0 0 1
+0 1 0
+1 0 0
+1 1 1
+2 0 3
+2 1 2
+3 0 2
+3 1 3
+4 0 5
+4 1 4
+5 0 4
+5 1 5

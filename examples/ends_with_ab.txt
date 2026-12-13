@@ -1,0 +1,15 @@
+# A DFA for the words over {a,b} that end with ab.
+# States 1 and 3 do the same thing, so the minimal automaton has 3 states.
+states: 0 1 2 3
+alphabet: a b
+initial: 0
+final: 2
+transitions:
+0 a 1
+0 b 0
+1 a 1
+1 b 2
+2 a 3
+2 b 0
+3 a 1
+3 b 2

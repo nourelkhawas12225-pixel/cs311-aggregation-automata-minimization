@@ -1,0 +1,102 @@
+===== examples/ends_with_ab.txt
+examples/ends_with_ab.txt: 4 state(s), alphabet ['a', 'b'], initial [0], final [2]
+  0 --a--> [1]
+  0 --b--> [0]
+  1 --a--> [1]
+  1 --b--> [2]
+  2 --a--> [3]
+  2 --b--> [0]
+  3 --a--> [1]
+  3 --b--> [2]
+
+Result
+minimised: 3 state(s), alphabet ['a', 'b'], initial [0], final [2]
+  0 --a--> [1]
+  0 --b--> [0]
+  1 --a--> [1]
+  1 --b--> [2]
+  2 --a--> [1]
+  2 --b--> [0]
+
+  merged pairs : [(0, 0), (1, 1), (1, 3), (2, 2), (3, 1), (3, 3)]
+  split pairs  : [(0, 1), (0, 2), (0, 3), (1, 0), (1, 2), (2, 0), (2, 1), (2, 3), (3, 0), (3, 2)]
+
+  pairs of states        : 16
+  calls to equiv         : 6
+  nodes in the formula DAG: 19
+  states before / after  : 4 / 3
+
+  language check: identical on every word up to length 5
+
+===== examples/even-zeros.txt
+examples/even-zeros.txt: 6 state(s), alphabet ['0', '1'], initial [0], final [0, 2, 3, 5]
+  0 --0--> [1]
+  0 --1--> [2]
+  1 --0--> [3]
+  1 --1--> [2]
+  2 --0--> [3]
+  2 --1--> [0]
+  3 --0--> [4]
+  3 --1--> [0]
+  4 --0--> [5]
+  4 --1--> [0]
+  5 --0--> [1]
+  5 --1--> [2]
+
+Result
+minimised: 5 state(s), alphabet ['0', '1'], initial [0], final [0, 2, 3]
+  0 --0--> [1]
+  0 --1--> [2]
+  1 --0--> [3]
+  1 --1--> [2]
+  2 --0--> [3]
+  2 --1--> [0]
+  3 --0--> [4]
+  3 --1--> [0]
+  4 --0--> [0]
+  4 --1--> [0]
+
+  merged pairs : [(0, 0), (0, 5), (1, 1), (2, 2), (3, 3), (4, 4), (5, 0), (5, 5)]
+  split pairs  : [(0, 1), (0, 2), (0, 3), (0, 4), (1, 0), (1, 2), (1, 3), (1, 4), (1, 5), (2, 0), (2, 1), (2, 3), (2, 4), (2, 5), (3, 0), (3, 1), (3, 2), (3, 4), (3, 5), (4, 0), (4, 1), (4, 2), (4, 3), (4, 5), (5, 1), (5, 2), (5, 3), (5, 4)]
+
+  pairs of states        : 36
+  calls to equiv         : 14
+  nodes in the formula DAG: 47
+  states before / after  : 6 / 5
+
+  language check: identical on every word up to length 5
+
+===== examples/paper-figure-1a.txt
+examples/paper-figure-1a.txt: 3 state(s), alphabet ['a'], initial [0], final [0, 1, 2]
+  0 --a--> [0, 1]
+  1 --a--> [0, 2]
+  2 --a--> [1]
+
+Result
+minimised: 1 state(s), alphabet ['a'], initial [0], final [0]
+  0 --a--> [0]
+
+  merged pairs : [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]
+  split pairs  : []
+
+  pairs of states        : 9
+  calls to equiv         : 6
+  nodes in the formula DAG: 44
+  states before / after  : 3 / 1
+
+  language check: identical on every word up to length 5
+
+===== examples/sample-output.txt
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/downloads/cs311-aggregation-automata-minimization/minimization/cli.py", line 168, in <module>
+    sys.exit(main())
+  File "/downloads/cs311-aggregation-automata-minimization/minimization/cli.py", line 161, in main
+    automaton = parse_automaton(handle.read(), name=args.file)
+  File "/downloads/cs311-aggregation-automata-minimization/minimization/automaton.py", line 273, in parse_automaton
+    raise ValueError("cannot read line: %r" % (raw_line,))
+ValueError: cannot read line: '===== examples/ends_with_ab.txt'
+
